@@ -1,1 +1,1 @@
-Crafting small-batch, logic-driven games and interactive experiences.
+Crafting small-scale, logic-driven games and interactive experiences.
